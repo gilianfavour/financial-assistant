@@ -1,0 +1,1 @@
+["hour", "day", "dayofweek", "is_cross_currency", "amount_diff", "log_amount_paid", "log_amount_received", "is_self_transfer", "payment_format_enc", "account_tx_count", "account_avg_amount", "account_unique_banks", "account_unique_receivers", "amount_vs_avg"]
